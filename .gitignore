@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+.vscode/
+bin/
+obj/
+*.user
+*.suo
+
+# Build outputs
+Debug/
+Release/
+
+# Rider
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

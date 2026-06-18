@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="adj Matrix and adj List/adj Matrix and adj List.vcxproj" />
+  <Project Path="Simple Problems/Simple Problems.vcxproj" />
+</Solution>

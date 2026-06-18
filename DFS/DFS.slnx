@@ -1,0 +1,66 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/DP/">
+    <Project Path="D:/Repos/Problem Solving/DFS/Climbing Stairs memo/Climbing Stairs memo.vcxproj" Id="e9b680e9-c44a-42b4-9dc8-49f50678cb4c" />
+    <Project Path="D:/Repos/Problem Solving/DFS/Climbing Stairs tabulation/Climbing Stairs tabulation.vcxproj" Id="fcc83675-e22c-4ef6-8762-3fbfa76b5638" />
+    <Project Path="D:/Repos/Problem Solving/DFS/Fibonacci Number memo/Fibonacci Number memo.vcxproj" Id="31eba9d2-b7c8-451d-9bdf-41c786fd4629" />
+    <Project Path="D:/Repos/Problem Solving/DFS/Fibonacci Number tabulation/Fibonacci Number tabulation.vcxproj" Id="dc8566a6-4ddf-4267-9420-ddaabe8ef89b" />
+    <Project Path="D:/Repos/Problem Solving/DFS/House Robber memo/House Robber memo.vcxproj" Id="6c82ec4c-81d5-4723-ab89-474fa0572ed9" />
+    <Project Path="D:/Repos/Problem Solving/DFS/House Robber/House Robber.vcxproj" Id="95c69667-8c8d-45b3-8c04-198ff7fffbe6" />
+    <Project Path="D:/Repos/Problem Solving/DFS/knapsack memo/knapsack memo.vcxproj" Id="78db527e-6f61-4503-a3b2-2ccf3198fbdc" />
+    <Project Path="D:/Repos/Problem Solving/DFS/knapsack tabulation/knapsack tabulation.vcxproj" Id="f09f1ab0-543b-4e2f-afe3-b2445d07fee3" />
+    <Project Path="D:/Repos/Problem Solving/DFS/LCS DP/LCS DP.vcxproj" Id="cf477edf-df33-4850-9c03-e77a539f3fce" />
+    <Project Path="D:/Repos/Problem Solving/DFS/LCS tuple/LCS tuple.vcxproj" Id="128971bd-49ab-4d2b-98f8-7ec825881822" />
+    <Project Path="D:/Repos/Problem Solving/DFS/LIS Memo/LIS Memo.vcxproj" Id="db99ac78-6b29-4017-ad76-2fa67933307e" />
+    <Project Path="D:/Repos/Problem Solving/DFS/LIS tabulation/LIS tabulation.vcxproj" Id="e8fc5f17-a2db-4437-8fe7-0a5c5ae90826" />
+    <Project Path="D:/Repos/Problem Solving/DFS/Matrix chain memo/Matrix chain memo.vcxproj" Id="26279c39-2b9a-412a-95b3-5c25d59fc587" />
+    <Project Path="D:/Repos/Problem Solving/DFS/Matrix chain tabulation/Matrix chain tabulation.vcxproj" Id="7033e239-9504-4af3-b9ec-b9de00dad276" />
+    <Project Path="D:/Repos/Problem Solving/DFS/Rod Cutting memo/Rod Cutting memo.vcxproj" Id="19f6f505-56f6-4faa-be19-2fff02320df4" />
+    <Project Path="D:/Repos/Problem Solving/DFS/rod cutting tabulation/rod cutting tabulation.vcxproj" Id="d0f516df-742e-4f8f-a406-080661b37486" />
+  </Folder>
+  <Folder Name="/geometry/">
+    <Project Path="define the point/define the point.vcxproj" Id="a3ef5f18-28d1-4ef9-b418-3a66d0a6b75e" />
+  </Folder>
+  <Folder Name="/MohamedHassan QUIZ/">
+    <Project Path="Area/Area.vcxproj" Id="e3acb5e6-3a0d-42db-adb5-a4591949e85f" />
+    <Project Path="celestial archives of Olympus/celestial archives of Olympus.vcxproj" Id="592d7b03-02d3-49fb-9ef8-22ae151bf7be" />
+    <Project Path="Great Library of Alexandria/Great Library of Alexandria.vcxproj" Id="0e817741-c746-44aa-9b1c-5e3b0b561be3" />
+    <Project Path="Hourse/Hourse.vcxproj" Id="3e3dceeb-de97-4e26-b6c5-24efde36aa8a" />
+  </Folder>
+  <Folder Name="/Number Theory/">
+    <Project Path="Binary Exponentiation/Binary Exponentiation.vcxproj" Id="bc5840b6-1adf-4f51-893b-0c2817ba1aee" />
+    <Project Path="D:/Repos/Problem Solving/DFS/Prime Factorization/Prime Factorization.vcxproj" Id="48905a31-94ad-419f-9a91-d25e341ec5ca" />
+    <Project Path="D:/Repos/Problem Solving/DFS/Try Any/Try Any.vcxproj" Id="c0cda95f-faaa-4d04-94f0-e4f32cf92160" />
+    <Project Path="GCD/GCD.vcxproj" Id="3b5c53a2-3c54-45fc-a389-eb9f3ed2f160" />
+    <Project Path="Is it Prime/Is it Prime.vcxproj" Id="52714ddc-f359-4329-97c8-ff2037ffa3c9" />
+    <Project Path="LCM/LCM.vcxproj" Id="68a607ea-4b66-4190-9613-9551e7c8aa15" />
+    <Project Path="Mod arithmetic/Mod arithmetic.vcxproj" Id="c318ef3c-60ef-4fef-b0a9-9fc2cb32b1d0" />
+    <Project Path="Prime numbers/Prime numbers.vcxproj" Id="08307b60-c1ef-44ac-9b42-f5d1a87b26a6" />
+  </Folder>
+  <Folder Name="/QUIZ(Out Come 1 &amp; 2 ) important/">
+    <Project Path="Counting Islands/Counting Islands.vcxproj" Id="dca8b59f-0dc4-4306-ba8b-86f8dc1284b4" />
+    <Project Path="D:/Repos/Problem Solving/DFS/Find the Smallest Missing Element/Find the Smallest Missing Element.vcxproj" Id="57f41c02-b9d0-4058-af24-6acdd5d5be6d" />
+    <Project Path="D:/Repos/Problem Solving/DFS/Jump Game/Jump Game.vcxproj" Id="6128dcc9-7f0b-4077-a398-16bf7fb858c0" />
+    <Project Path="D:/Repos/Problem Solving/DFS/Minimum Number of Platforms/Minimum Number of Platforms.vcxproj" Id="1410bb8a-c929-4562-a7dd-2427e379542b" />
+    <Project Path="D:/Repos/Problem Solving/DFS/Search a 2D Matrix/Search a 2D Matrix.vcxproj" Id="2704af08-9b30-49ec-905b-4c551e944f4f" />
+    <Project Path="network of friends/network of friends.vcxproj" Id="44c50dfc-7908-457e-9b14-c7ce5aa37fb8" />
+    <Project Path="Power Set/Power Set.vcxproj" Id="6f57eb5b-8f30-4714-9bd3-6e0ea244f29b" />
+    <Project Path="Queen Problem/Queen Problem.vcxproj" Id="d2cfde41-4538-40b3-8509-e21799206d5e" />
+    <Project Path="Shortest Path with Weights/Shortest Path with Weights.vcxproj" Id="96854282-3ea1-4734-b32d-ac63f34fdb82" />
+  </Folder>
+  <Folder Name="/String Processing/">
+    <Project Path="KMP/KMP.vcxproj" Id="148c2858-3a36-477d-b3bf-dc75b46f4282" />
+    <Project Path="LCP/LCP.vcxproj" Id="94e97f4c-7bbf-489b-9338-c00a59c9d335" />
+  </Folder>
+  <Project Path="D:/Repos/Problem Solving/DFS/Colors Fill/Colors Fill.vcxproj" Id="3b017cdb-3816-4078-acc8-1cb3a0e74c25" />
+  <Project Path="D:/Repos/Problem Solving/DFS/Cow come home/Cow come home.vcxproj" Id="19ca4fa4-7d1c-4fbd-a3c4-c7e814276a5f" />
+  <Project Path="D:/Repos/Problem Solving/DFS/DFS Im/DFS Im.vcxproj" Id="aaf27112-7ca4-4c1f-bb59-70ac7c674353" />
+  <Project Path="D:/Repos/Problem Solving/DFS/dijkstra/dijkstra.vcxproj" Id="5dafcefc-f95e-4796-a71d-ef599fa3fa95" />
+  <Project Path="D:/Repos/Problem Solving/DFS/Island Problem/Island Problem.vcxproj" Id="b224d4b1-7cde-4ba1-8fc5-72d024b2aad3" />
+  <Project Path="D:/Repos/Problem Solving/DFS/Maze/Maze.vcxproj" Id="4f91c324-ace2-4e0c-b326-93907ae87042" />
+  <Project Path="D:/Repos/Problem Solving/DFS/Test , BFS , DFS/Test , BFS , DFS.vcxproj" Id="581bb271-5a4a-450e-a64d-843d083c5f66" />
+  <Project Path="D:/Repos/Problem Solving/DFS/wordList/wordList.vcxproj" Id="285eb6d8-45c2-44a9-a5c2-a05435780311" />
+</Solution>
